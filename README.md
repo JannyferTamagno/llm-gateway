@@ -51,7 +51,7 @@ As decisões de arquitetura estão em [`docs/adr`](docs/adr).
 ## Instalação
 
 ```bash
-git clone <url-do-seu-repositorio>
+git clone https://github.com/JannyferTamagno/llm-gateway.git
 cd llm-gateway
 
 python3 -m venv .venv
